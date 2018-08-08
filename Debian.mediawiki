@@ -1,4 +1,4 @@
-### Saving configuration during update
+=== Saving configuration during update ===
  `Configuration file '/etc/pam-accesscontrol.d/pam-accesscontrol.conf'`
   `==> Modified (by you or by a script) since installation.`
   `==> Package distributor has shipped an updated version.`
