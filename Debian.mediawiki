@@ -25,7 +25,7 @@ There is no magic behind it. This is default apt(1) behavior. To be sure, run dp
  Conffiles:
   /etc/pam-accesscontrol.d/pam-accesscontrol.conf f79302a21813ed5c7336ee032459b35e
  Description: PAM-ACCESSCONTROL is writen in python and use PAM to control login access to
-  the host via SSH, sddm, slim, gdm, kdm, xdm, lightdm, and tty/login(1).
+  the host via SSH, sddm, slim, kdm, xdm, lightdm, and tty/login(1).
   It makes it possible to manages access for some group of users or, for example,
   depend on configuration can ask user for confirmation about establishing each
   new incoming SSH-connection.
