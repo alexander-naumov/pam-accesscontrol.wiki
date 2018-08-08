@@ -10,7 +10,7 @@ It is possible during package update to save your current configuration or use t
        Z     : start a shell to examine the situation
   The default action is to keep your current version.
  *** pam-accesscontrol.conf (Y/I/N/O/D/Z) [default=N] ?
-There is no magic behind it. This is default apt(1) behavior. To check it just run:
+There is no magic behind it. This is default apt(1) behavior. To be sure, run dpkg(1) with <code>--status</code> option and check <code>Conffiles</code> parameter:
  $ dpkg --status pam-accesscontrol
  Package: pam-accesscontrol
  Status: install ok installed
