@@ -1,4 +1,5 @@
 === Saving configuration during update ===
+It is possible during package update to save your current configuration or use the package maintainer's version (set it to default, i.e. open each interface for everybody). apt(1) will ask about it:
  Configuration file '/etc/pam-accesscontrol.d/pam-accesscontrol.conf'
   ==> Modified (by you or by a script) since installation.
   ==> Package distributor has shipped an updated version.
@@ -9,3 +10,5 @@
        Z     : start a shell to examine the situation
   The default action is to keep your current version.
  *** pam-accesscontrol.conf (Y/I/N/O/D/Z) [default=N] ?
+There is no magic behind it. This is default apt(1) behavior. To check it just run:
+ $ dpkg --status pam-accesscontrol
