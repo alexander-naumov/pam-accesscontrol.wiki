@@ -1,4 +1,4 @@
-pam-accesscontrol supports CentOS_7 and could be installed by using yum(8). Here you can find step-by-step installation manual.
+pam-accesscontrol supports https://centos.org[CentOS_7] and could be installed by using yum(8). Here you can find step-by-step installation manual.
 
 = Installation =
 
