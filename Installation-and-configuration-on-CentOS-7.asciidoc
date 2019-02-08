@@ -24,4 +24,4 @@ In case you have an X server running and want to use *ASK* option, you will need
 
 SEE ALSO:
 
-* https://github.com/alexander-naumov/pam-accesscontrol/issues/19[Provide minimalist version without any requirement to the X server]
+* https://github.com/alexander-naumov/pam-accesscontrol/issues/19[Provide minimalist version without any X server requirements]
