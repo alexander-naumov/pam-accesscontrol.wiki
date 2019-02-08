@@ -10,7 +10,7 @@ After that add pam-accesscontrol repo and pam-accesscontrol package:
 
  # cd /etc/yum.repos.d/
  # yum -y install wget
- # wget https://download.opensuse.org/repositories/home:Alexander_Naumov:pam-accesscontrol/CentOS_7/home:Alexander_Naumov:pam-accesscontrol.repo
+ # wget https://download.opensuse.org/repositories/home:Alexander_Naumov:DEV-pam-accesscontrol/CentOS_7/home:Alexander_Naumov:DEV-pam-accesscontrol.repo
  # yum -y install pam-accesscontrol
 
 == Qt5 library for Python3 ==
