@@ -16,7 +16,7 @@ After that add pam-accesscontrol repo and pam-accesscontrol package:
 == Qt5 library for Python3 ==
 Unfortunately, EPEL repository doesn't provide python3-qt5 package. This package provide support for *ASK* access option of pam-accesscontrol. You don't need to install it if you don't want to use this option (for example, if you don't use X server). Be careful, in this case *ASK* will be interpreted as a *CLOSE* option.
 
-In case you have an X server running and want to use *ASK* option, you will need to install Qt5 library for Python3 manually:
+In case you have an X server running and want to use *ASK* option, you will need to install Qt5 library for Python3 manually by using https://en.wikipedia.org/wiki/Pip_(package_manager)[pip]:
 
  # yum -y install https://rhel7.iuscommunity.org/ius-release.rpm
  # yum -y install python36u-pip
