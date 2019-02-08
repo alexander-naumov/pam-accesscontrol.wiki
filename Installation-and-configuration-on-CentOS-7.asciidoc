@@ -22,4 +22,6 @@ In case you have an X server running and want to use *ASK* option, you will need
  # yum -y install python36u-pip
  # pip3.6 install pyqt5
 
+SEE ALSO:
 
+* https://github.com/alexander-naumov/pam-accesscontrol/issues/19[Provide minimalist version without any requirement to X server]
